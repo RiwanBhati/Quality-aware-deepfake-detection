@@ -1,0 +1,15 @@
+{
+  "gate_config": {
+    "decision_boundary": 0.5,
+    "confidence_margin": 0.18,
+    "min_usable_frames": 3,
+    "min_quality_score": 0.48,
+    "min_face_size_px": 45.0,
+    "min_laplacian_var": 15.0,
+    "min_brightness": 35.0,
+    "max_brightness": 225.0,
+    "max_blockiness": 0.09
+  },
+  "matched_confidence_only_margin": 0.43,
+  "learned_gate_threshold": 0.8762
+}

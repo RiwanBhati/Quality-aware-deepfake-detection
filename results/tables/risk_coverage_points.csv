@@ -1,0 +1,71 @@
+policy,coverage,risk,selective_accuracy
+Confidence-Only,0.15,0.0646,0.9354
+Confidence-Only,0.175,0.0729,0.9271
+Confidence-Only,0.2,0.0842,0.9158
+Confidence-Only,0.225,0.0839,0.9161
+Confidence-Only,0.25,0.098,0.902
+Confidence-Only,0.275,0.1169,0.8831
+Confidence-Only,0.3,0.1259,0.8741
+Confidence-Only,0.325,0.1366,0.8634
+Confidence-Only,0.35,0.1399,0.8601
+Confidence-Only,0.375,0.1497,0.8503
+Confidence-Only,0.4,0.1633,0.8367
+Confidence-Only,0.425,0.1669,0.8331
+Confidence-Only,0.45,0.1791,0.8209
+Confidence-Only,0.475,0.188,0.812
+Confidence-Only,0.5,0.1908,0.8092
+Confidence-Only,0.525,0.1983,0.8017
+Confidence-Only,0.55,0.2087,0.7913
+Confidence-Only,0.575,0.2165,0.7835
+Confidence-Only,0.6,0.2287,0.7713
+Confidence-Only,0.625,0.2433,0.7567
+Confidence-Only,0.65,0.2527,0.7473
+Confidence-Only,0.675,0.2593,0.7407
+Confidence-Only,0.7,0.2668,0.7332
+Confidence-Only,0.725,0.2787,0.7213
+Confidence-Only,0.75,0.2844,0.7156
+Confidence-Only,0.775,0.2897,0.7103
+Confidence-Only,0.8,0.2997,0.7003
+Confidence-Only,0.825,0.303,0.697
+Confidence-Only,0.85,0.3091,0.6909
+Confidence-Only,0.875,0.3102,0.6898
+Confidence-Only,0.9,0.3158,0.6842
+Confidence-Only,0.925,0.3199,0.6801
+Confidence-Only,0.95,0.3271,0.6729
+Confidence-Only,0.975,0.3312,0.6688
+Confidence-Only,1.0,0.3357,0.6643
+Quality+Confidence (Calibrated),0.15,0.0578,0.9422
+Quality+Confidence (Calibrated),0.175,0.0671,0.9329
+Quality+Confidence (Calibrated),0.2,0.0791,0.9209
+Quality+Confidence (Calibrated),0.225,0.0907,0.9093
+Quality+Confidence (Calibrated),0.25,0.0959,0.9041
+Quality+Confidence (Calibrated),0.275,0.1002,0.8998
+Quality+Confidence (Calibrated),0.3,0.1088,0.8912
+Quality+Confidence (Calibrated),0.325,0.113,0.887
+Quality+Confidence (Calibrated),0.35,0.1283,0.8717
+Quality+Confidence (Calibrated),0.375,0.1429,0.8571
+Quality+Confidence (Calibrated),0.4,0.1492,0.8508
+Quality+Confidence (Calibrated),0.425,0.1597,0.8403
+Quality+Confidence (Calibrated),0.45,0.1633,0.8367
+Quality+Confidence (Calibrated),0.475,0.1697,0.8303
+Quality+Confidence (Calibrated),0.5,0.1776,0.8224
+Quality+Confidence (Calibrated),0.525,0.1914,0.8086
+Quality+Confidence (Calibrated),0.55,0.2022,0.7978
+Quality+Confidence (Calibrated),0.575,0.213,0.787
+Quality+Confidence (Calibrated),0.6,0.2219,0.7781
+Quality+Confidence (Calibrated),0.625,0.2392,0.7608
+Quality+Confidence (Calibrated),0.65,0.2465,0.7535
+Quality+Confidence (Calibrated),0.675,0.254,0.746
+Quality+Confidence (Calibrated),0.7,0.2653,0.7347
+Quality+Confidence (Calibrated),0.725,0.2766,0.7234
+Quality+Confidence (Calibrated),0.75,0.283,0.717
+Quality+Confidence (Calibrated),0.775,0.289,0.711
+Quality+Confidence (Calibrated),0.8,0.2953,0.7047
+Quality+Confidence (Calibrated),0.825,0.2999,0.7001
+Quality+Confidence (Calibrated),0.85,0.3007,0.6993
+Quality+Confidence (Calibrated),0.875,0.3073,0.6927
+Quality+Confidence (Calibrated),0.9,0.3129,0.6871
+Quality+Confidence (Calibrated),0.925,0.3172,0.6828
+Quality+Confidence (Calibrated),0.95,0.3228,0.6772
+Quality+Confidence (Calibrated),0.975,0.3312,0.6688
+Quality+Confidence (Calibrated),1.0,0.3357,0.6643

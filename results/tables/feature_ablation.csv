@@ -1,0 +1,7 @@
+variant,n_total,n_accepted,coverage,selective_accuracy,balanced_accuracy,risk,f1
+Full Quality+Confidence Gate,1960,360,0.1837,0.8861,0.8859,0.1139,0.8951
+w/o Face Resolution Check,1960,360,0.1837,0.8861,0.8859,0.1139,0.8951
+w/o Blur (Laplacian) Check,1960,373,0.1903,0.8847,0.8836,0.1153,0.8959
+w/o Brightness Check,1960,362,0.1847,0.8867,0.8864,0.1133,0.8962
+w/o Blockiness Check,1960,577,0.2944,0.8284,0.8295,0.1716,0.8177
+w/o Overall Quality Score,1960,398,0.2031,0.8869,0.8864,0.1131,0.8951

@@ -1,0 +1,5 @@
+policy,n_total,n_accepted,coverage,selective_accuracy,balanced_accuracy,risk,f1
+no_abstention,1960,1960,1.0,0.6643,0.6643,0.3357,0.7086
+confidence_only,1960,390,0.199,0.9154,0.9186,0.0846,0.9397
+quality_plus_confidence,1960,360,0.1837,0.8861,0.8859,0.1139,0.8951
+quality_plus_confidence_learned,1960,362,0.1847,0.9282,0.9296,0.0718,0.9404
