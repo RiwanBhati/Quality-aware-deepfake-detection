@@ -92,11 +92,21 @@ def tab_live_analysis() -> None:
             else:
                 st.info("No local FF++ sample videos found. Upload a video above.")
 
+        policy_options = [
+            "quality_plus_confidence_learned",
+            "quality_plus_confidence",
+            "confidence_only",
+            "no_abstention",
+        ]
+        if pipeline.gate.learned_params is None:
+            policy_options.remove("quality_plus_confidence_learned")
+
         policy = st.selectbox(
             "Decision policy",
-            ["quality_plus_confidence", "confidence_only", "no_abstention"],
+            policy_options,
             format_func=lambda x: {
-                "quality_plus_confidence": "Quality + Confidence (Proposed QAD-SD)",
+                "quality_plus_confidence_learned": "Quality + Confidence (Calibrated Logistic Gate)",
+                "quality_plus_confidence": "Quality + Confidence (Rule-Based QAD-SD)",
                 "confidence_only": "Confidence-Only Abstention (Baseline 2)",
                 "no_abstention": "No Abstention (Binary Baseline 1)",
             }[x],
@@ -178,15 +188,22 @@ def tab_live_analysis() -> None:
         )
         st.dataframe(q_table, use_container_width=True, hide_index=True)
 
-        # Show side-by-side comparison across all 3 policies on this video
+        # Show side-by-side comparison across all policies on this video
         st.markdown("#### Policy Comparison on This Video")
         pol_rows = []
-        for p_name, label in [
+        compare_list = [
             ("no_abstention", "No Abstention"),
-            ("confidence_only", "Confidence-Only"),
-            ("quality_plus_confidence", "Quality + Confidence"),
-        ]:
-            d_other = ReliabilityGate(gcfg).decide(agg, quality, policy=p_name)  # type: ignore[arg-type]
+            ("confidence_only", f"Confidence-Only (margin={gcfg.confidence_margin:.2f})"),
+            ("quality_plus_confidence", "Quality + Confidence (Rule Gate)"),
+        ]
+        if pipeline.gate.learned_params is not None:
+            compare_list.append(
+                ("quality_plus_confidence_learned", "Quality + Confidence (Calibrated Logistic)")
+            )
+
+        cmp_gate = ReliabilityGate(gcfg, learned_params=pipeline.gate.learned_params)
+        for p_name, label in compare_list:
+            d_other = cmp_gate.decide(agg, quality, policy=p_name)  # type: ignore[arg-type]
             pol_rows.append(
                 {
                     "Policy": label,

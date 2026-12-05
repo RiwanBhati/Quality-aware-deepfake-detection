@@ -63,6 +63,8 @@ class QADSDPipeline:
         self.aggregator = PredictionAggregator(method="mean")
 
         gate_cfg = self.cfg["gate"]
+        tuned_json = project_root / self.cfg["paths"]["results_dir"] / "tuned_gate.json"
+        learned_params = ReliabilityGate.load_learned_params(tuned_json)
         self.gate = ReliabilityGate(
             GateConfig(
                 decision_boundary=gate_cfg["decision_boundary"],
@@ -74,7 +76,8 @@ class QADSDPipeline:
                 min_brightness=gate_cfg["min_brightness"],
                 max_brightness=gate_cfg["max_brightness"],
                 max_blockiness=gate_cfg["max_blockiness"],
-            )
+            ),
+            learned_params=learned_params,
         )
 
     def analyze_video(

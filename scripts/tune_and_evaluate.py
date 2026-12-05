@@ -405,12 +405,24 @@ def main() -> None:
     learned_clf, learned_thr = fit_calibrated_gate(val_df, val_q_cov)
     print(f"[INFO] Calibrated Logistic Gate val threshold={learned_thr} (target val cov={val_q_cov})")
 
+    scaler = learned_clf.named_steps["standardscaler"]
+    lr = learned_clf.named_steps["logisticregression"]
+    feat_cols = list(build_feature_matrix(val_df.head(1)).columns)
+
     with open(results_dir / "tuned_gate.json", "w", encoding="utf-8") as f:
         json.dump(
             {
                 "gate_config": best_cfg.__dict__,
                 "matched_confidence_only_margin": matched_conf_margin,
                 "learned_gate_threshold": learned_thr,
+                "learned_gate_params": {
+                    "feature_names": feat_cols,
+                    "mean": [round(float(v), 8) for v in scaler.mean_],
+                    "scale": [round(float(v), 8) for v in scaler.scale_],
+                    "coef": [round(float(v), 8) for v in lr.coef_[0]],
+                    "intercept": round(float(lr.intercept_[0]), 8),
+                    "threshold": learned_thr,
+                },
             },
             f,
             indent=2,

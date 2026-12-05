@@ -11,5 +11,45 @@
     "max_blockiness": 0.09
   },
   "matched_confidence_only_margin": 0.43,
-  "learned_gate_threshold": 0.8762
+  "learned_gate_threshold": 0.8762,
+  "learned_gate_params": {
+    "feature_names": [
+      "conf_margin",
+      "score_std",
+      "log_face_size",
+      "log_lap",
+      "bright_dev",
+      "blockiness",
+      "quality_score"
+    ],
+    "mean": [
+      0.28823418,
+      0.1428766,
+      4.81185096,
+      2.9945549,
+      0.21755394,
+      0.09789765,
+      0.50972951
+    ],
+    "scale": [
+      0.15220937,
+      0.09709972,
+      0.61992029,
+      1.13330497,
+      0.25110719,
+      0.13296361,
+      0.19177787
+    ],
+    "coef": [
+      0.92279012,
+      0.03026855,
+      -0.13402809,
+      -0.28680878,
+      0.35604152,
+      -0.01728919,
+      0.91474688
+    ],
+    "intercept": 1.16049113,
+    "threshold": 0.8762
+  }
 }
