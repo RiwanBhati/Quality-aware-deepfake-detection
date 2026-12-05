@@ -24,12 +24,12 @@ st.set_page_config(
     layout="wide",
 )
 
-# Hide Streamlit's default "200MB per file ..." dropzone subtext
+# Hide Streamlit's file uploader size/instructions line completely
 st.markdown(
     """
     <style>
-    [data-testid="stFileUploaderDropzoneInstructions"] small {
-        display: none;
+    [data-testid="stFileUploaderDropzoneInstructions"] {
+        display: none !important;
     }
     </style>
     """,
