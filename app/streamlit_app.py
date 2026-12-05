@@ -24,6 +24,18 @@ st.set_page_config(
     layout="wide",
 )
 
+# Hide Streamlit's default "200MB per file ..." dropzone subtext
+st.markdown(
+    """
+    <style>
+    [data-testid="stFileUploaderDropzoneInstructions"] small {
+        display: none;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 
 @st.cache_resource
 def load_pipeline() -> QADSDPipeline:
